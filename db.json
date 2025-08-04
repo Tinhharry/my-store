@@ -1,0 +1,22 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Áo thun nam",
+      "price": 199000,
+      "categoryId": 1,
+      "image": "product_man1.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Váy nữ xinh",
+      "price": 299000,
+      "categoryId": 2,
+      "image": "product_woman1.jpg"
+    }
+  ],
+  "categories": [
+    { "id": 1, "name": "Thời trang nam" },
+    { "id": 2, "name": "Thời trang nữ" }
+  ]
+}
